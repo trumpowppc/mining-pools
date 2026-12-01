@@ -210,6 +210,15 @@
       "hashpoolpro.com"
     ],
     "link": "https://hashpoolpro.com"
+  },
+  {
+    "id": 20,
+    "name": "Blazecoin Pool",
+    "addresses": [
+      "TJhLpfJeyX8m1YMRWYKguowEMGS3DNLxPe"
+    ],
+    "tags": [],
+    "link": "https://blazecoin.co.uk/Mining"
   }
   
 ]
